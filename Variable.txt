@@ -1,0 +1,98 @@
+LOGIN PAGE
+Dim email As String          :It may contain a combination of letters, digits and symbols
+Dim password As String       :It may contain a combination of letters, digits and symbols
+
+EMPLOYEE_REGISTRATION
+Dim employeeName As String   :To allow long letters and spaces
+Dim employeeID As String     :It may contain a combination of letters and digits
+Dim email As String          :It may contain a combination of letters, digits and symbols
+Dim password As String       :It may contain a combination of letters, digits and symbols
+Dim employeePhone As String  :It may start with 0 or +, is too long for an Integer and is never used in calculations
+
+OPTIONS PAGE (inventory or supply)
+Dim selectedOption As String :Holds the text of the choice the user makes
+
+INVENTORY ANALYSIS (We chose a phone selling shop, so the inventory is phones. One set of variables is reused for every brand)
+Dim brandName As String      :Brand names are text, e.g. Tecno, Samsung, Itel
+Dim stockLevel As Integer    :The number of phones of that brand in storage, always a whole number
+Dim maxStock As Integer      :The number of phones that counts as 100% stock for that brand
+Dim stockPercentage As Decimal :Calculated as stockLevel / maxStock x 100, and may have decimals
+
+BRAND DETAILS (One form reused for every brand)
+Dim brandName As String      :Brand names are text
+Dim modelName As String      :It may contain a combination of letters and digits, e.g. Camon 30
+Dim supplierName As String   :Company name, a combination of letters and spaces (chosen from a dropdown filled from the supplier form)
+Dim unitsSupplied As Integer :Number of phones delivered by the supplier, always whole
+Dim unitsSold As Integer     :Number of phones of that model sold, always whole
+Dim unitsRemaining As Integer :Number of phones left in storage, calculated as unitsSupplied - unitsSold
+Dim unitPrice As Decimal     :Money can have cents, so it needs decimals
+
+SUPPLIER FORM
+Dim supplierID As String     :It may contain a combination of letters and digits
+Dim supplierName As String   :Company name, a combination of letters and spaces
+Dim supplierPhone As String  :It may start with 0 or +, is too long for an Integer and is never used in calculations
+Dim supplierEmail As String  :It may contain a combination of letters, digits and symbols
+Dim supplierAddress As String :Text with letters, digits and symbols
+Dim unitsSupplied As Integer :Number of phones supplied, always whole
+Dim unitPrice As Decimal     :Price per phone from the supplier, money with decimals
+Dim amountOwed As Decimal    :Price still owed to the supplier, money used in calculations
+
+PURCHASE ORDER FORM
+Dim orderID As String        :It may contain a combination of letters and digits
+Dim orderDate As Date        :Holds a calendar date, so dates can be compared and sorted
+Dim supplierName As String   :Company name, chosen from the supplier dropdown
+Dim brandName As String      :Brand names are text
+Dim modelName As String      :It may contain a combination of letters and digits
+Dim quantityOrdered As Integer :Number of phones ordered, always whole
+Dim unitCost As Decimal      :Cost per phone, money with decimals
+Dim totalCost As Decimal     :Calculated as quantityOrdered x unitCost
+
+CUSTOMS AND IMPORT COSTS FORM
+Dim importID As String       :It may contain a combination of letters and digits
+Dim dutyAmount As Decimal    :Customs duty is money with decimals
+Dim portCharges As Decimal   :Port fees are money with decimals
+Dim totalImportCost As Decimal :Calculated as dutyAmount + portCharges
+
+TRANSPORT LOGISTICS FORM (port to shop and shop to client)
+Dim shipmentID As String     :It may contain a combination of letters and digits
+Dim routeType As String      :Text such as Port to Shop or Shop to Client
+Dim pickupLocation As String :Place names are text
+Dim destination As String    :Place names are text
+Dim vehicleNumber As String  :Number plates mix letters and digits, e.g. KDA 123A
+Dim driverName As String     :To allow long letters and spaces
+Dim driverPhone As String    :It may start with 0 or +, is too long for an Integer and is never used in calculations
+Dim dispatchDate As Date     :Holds the date the goods left
+Dim deliveryDate As Date     :Holds the date the goods arrived
+Dim transportCost As Decimal :Money with decimals
+Dim deliveryStatus As String :Text such as Pending, In Transit or Delivered
+
+SALES FORM (retail or wholesale)
+Dim saleID As String         :It may contain a combination of letters and digits
+Dim saleDate As Date         :Holds the date of the sale
+Dim customerName As String   :To allow long letters and spaces
+Dim customerPhone As String  :It may start with 0 or +, is too long for an Integer and is never used in calculations
+Dim saleType As String       :Text, either Retail or Wholesale
+Dim brandName As String      :Brand names are text
+Dim modelName As String      :It may contain a combination of letters and digits
+Dim quantitySold As Integer  :Number of phones sold, always whole
+Dim sellingPrice As Decimal  :Price per phone, money with decimals
+Dim totalSale As Decimal     :Calculated as quantitySold x sellingPrice
+
+PAYMENTS TO SUPPLIERS FORM
+Dim paymentID As String      :It may contain a combination of letters and digits
+Dim supplierName As String   :Company name, chosen from the supplier dropdown
+Dim amountOwed As Decimal    :Total money owed to the supplier
+Dim amountPaid As Decimal    :Money paid so far, with decimals
+Dim balanceDue As Decimal    :Calculated as amountOwed - amountPaid
+Dim paymentDate As Date      :Holds the date of the payment
+Dim paymentMethod As String  :Text such as Cash, Bank or M-Pesa
+
+STOCK REPORT AND LOW STOCK ALERT
+Dim brandName As String      :Brand names are text
+Dim stockLevel As Integer    :The number of phones of that brand in storage, always whole
+Dim maxStock As Integer      :The number of phones that counts as 100% stock
+Dim stockPercentage As Decimal :Calculated as stockLevel / maxStock x 100, and may have decimals
+Dim reorderLevel As Integer  :Stock level at which a warning appears, always whole
+Dim lowStockStatus As String :Text such as OK or Reorder Now 
+
+
