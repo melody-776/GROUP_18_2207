@@ -1,3 +1,4 @@
+create database if not exists inventorywarehousedb;
 use inventorywarehousedb;
 
 
@@ -104,3 +105,7 @@ CREATE TABLE IF NOT EXISTS supplier_payments (
     paymentMethod  VARCHAR(20),
     FOREIGN KEY (supplierID) REFERENCES suppliers(supplierID)
 );
+
+create user 'app_user'@'localhost' identified BY 'P48xag8362';
+grant select, insert, update, delete on inventorywarehousedb.*to 'app_user'@'localhost';
+flush privileges;
